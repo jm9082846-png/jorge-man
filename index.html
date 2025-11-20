@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JLM Design and Vinyl — Manual Corporativo</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@700&f[]=satoshi@300,400,500,700,900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                bg: '#0d0e11',
+                dark: '#111216',
+                accent: '#b37a32',
+                'accent-glow': 'rgba(179,122,50,0.4)',
+                text: '#f2f2f2',
+                muted: '#8a8f96',
+                panel: 'rgba(17, 18, 22, 0.95)',
+              }
+            },
+            fontFamily: {
+              display: ['Clash Display', 'sans-serif'],
+              body: ['Satoshi', 'sans-serif'],
+            },
+            animation: {
+              'scroll-text': 'scrollText 60s linear infinite',
+            },
+            keyframes: {
+              scrollText: {
+                '0%': { transform: 'translateX(0)' },
+                '100%': { transform: 'translateX(-20%)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #0d0e11;
+        color: #f2f2f2;
+        overflow: hidden; /* Prevent scroll on body, handle in containers */
+      }
+      /* Custom scrollbar for internal containers */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #111216;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #333;
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #b37a32;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
